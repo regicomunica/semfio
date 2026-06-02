@@ -1,0 +1,3 @@
+127.0.0.1 - - [02/Jun/2026 07:34:03] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jun/2026 07:34:03] "GET /global.css HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jun/2026 07:34:06] "GET /dashboard.html HTTP/1.1" 200 -
