@@ -1,0 +1,24 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/regicomunica/semfio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/regicomunica/semfio/issues"
+  },
+  "homepage": "https://github.com/regicomunica/semfio#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}
